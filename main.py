@@ -1,13 +1,5 @@
-def main():
-    print("Hello learners!")
-
-if __name__ == "__main__":
-    main()
-
-
 def addmultiplenumbers(numbers):
     return sum(numbers)
-print(addmultiplenumbers([12]))
 
 
 def multiplymultiplenumbers(numbers):
@@ -15,14 +7,25 @@ def multiplymultiplenumbers(numbers):
     for n in numbers:
         result *= n
     return result
-print(multiplymultiplenumbers([12]))
 
 
 def isiteven(number):
-    return number % 2 == 0
-isiteven(15)
+    if isinstance(number, int):
+        return number % 2 == 0
+    return False
+
+def isitaninteger(number):
+    if isinstance(number, int):
+        return True
+    return False
 
 
-def isitaninteger(num):
-    return isinstance(num, int)
-print(isitaninteger(12))
+def main():
+    print("Hello learners!")
+    print(addmultiplenumbers([1,2,5,7]))
+    print(multiplymultiplenumbers([2,4,2]))
+    print(isiteven(12))
+    print(isitaninteger(8))
+
+if __name__ == "__main__":
+    main()
